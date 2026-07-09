@@ -1,0 +1,39 @@
+/* 1. Smooth Scrolling Behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* 2. Custom Navbar Adjustments */
+.navbar {
+    backdrop-filter: blur(10px); /* Gives a modern translucent blurred background effect */
+    background-color: rgba(33, 37, 41, 0.95) !important; 
+    transition: all 0.3s ease-in-out;
+}
+
+/* 3. Smooth Button Hover Animations */
+.btn-success {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-success:hover {
+    transform: translateY(-3px); /* Subtle lift effect */
+    box-shadow: 0 5px 15px rgba(25, 135, 84, 0.4);
+}
+
+.btn-outline-light {
+    transition: transform 0.2s ease;
+}
+
+.btn-outline-light:hover {
+    transform: translateY(-3px);
+}
+
+/* 4. Profile Placeholder Subtle Glow */
+.ratio-1x1 {
+    box-shadow: 0 0 20px rgba(25, 135, 84, 0.1);
+    transition: border-color 0.3s ease;
+}
+
+.ratio-1x1:hover {
+    border-color: #198754 !important; /* Turns glow green on hover */
+}
